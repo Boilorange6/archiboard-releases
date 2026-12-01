@@ -1,8 +1,8 @@
-version: 0.22.0
+version: 0.23.0
 files:
-  - url: https://github.com/Boilorange6/archiboard-releases/releases/download/desktop-v0.22.0/Archiboard-Desktop-Setup-0.22.0.exe
-    sha512: Rg4ztozXDvEVJOGDs1iJyiy6evKXueT2/9hC4pNvvbNl0J53hf43M9dxFCgq7IRmKNWr3OK7EhqElHjsuPsGUQ==
-    size: 131356848
-path: https://github.com/Boilorange6/archiboard-releases/releases/download/desktop-v0.22.0/Archiboard-Desktop-Setup-0.22.0.exe
-sha512: Rg4ztozXDvEVJOGDs1iJyiy6evKXueT2/9hC4pNvvbNl0J53hf43M9dxFCgq7IRmKNWr3OK7EhqElHjsuPsGUQ==
-releaseDate: '2026-11-25T09:22:26.392Z'
+  - url: https://github.com/Boilorange6/archiboard-releases/releases/download/desktop-v0.23.0/Archiboard-Desktop-Setup-0.23.0.exe
+    sha512: kvaWXEp7p7XyebdXN6t/kbdiZH5QYXESrcNdME0/lfHFcy11a74fN7OHfYbgTqmvpR0wVbKtIFPZk14a/7+LDQ==
+    size: 130779468
+path: https://github.com/Boilorange6/archiboard-releases/releases/download/desktop-v0.23.0/Archiboard-Desktop-Setup-0.23.0.exe
+sha512: kvaWXEp7p7XyebdXN6t/kbdiZH5QYXESrcNdME0/lfHFcy11a74fN7OHfYbgTqmvpR0wVbKtIFPZk14a/7+LDQ==
+releaseDate: '2026-12-01T00:58:32.703Z'
